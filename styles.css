@@ -126,3 +126,12 @@
     color: rgba(0, 0, 0, 0.6);
     margin-bottom: 6px;
 }
+button
+{
+    outline: none;
+    margin: 28px;
+    padding: 8px 40px;
+    border-radius: 7%;
+    background-color: #596D48;
+    color: white;
+}
