@@ -3,6 +3,15 @@
     box-sizing: border-box;
     margin: 0%;
 }
+@font-face
+{
+    font-family: "norse";
+    src: url("/photoes/Norse.otf") format("opentype"),
+         url("/photoes/Norsebold.otf") format("opentype");
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
 .container
 {
     display: flex;
@@ -17,4 +26,21 @@
     background-position: center center;
     display: flex;
     flex-direction: column;
+}
+.logo
+{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(0, 0, 0, 0.4);
+    height: 100px;
+    margin-top: 20vh;
+    margin-bottom: auto;
+}
+.page-title
+{
+    font-family: "norse";
+    color: white;
+    font-size: 65px;
+
 }
