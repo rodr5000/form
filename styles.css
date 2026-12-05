@@ -96,6 +96,33 @@
 }
 .content-1 input , .content-2 input
 {
-    border: 1px grey;
-    border-radius: 8px;
+    border: 1px solid #E5E7EB;
+    border-radius: 4px;
+    padding: 8px 10px;
+    font-size: 1rem;
+    box-shadow: 0 0 3px rgba(0, 0, 0, 0.08);
+    outline: none;
+}
+.content-1 input:user-invalid , .content-2 input:user-invalid
+{
+    border-color: red;
+}
+.content-1 input:user-valid , .content-2 input:user-valid 
+{
+    border-color: green;
+}
+.content-1 input:focus , .content-2 input:focus 
+{
+    border-color: blue;
+    box-shadow: 2px 3px 6px rgba(0, 0, 0, 0.18);
+    transform: scale(1.02);
+}
+
+.content-1 label , .content-2 label
+{
+    font-size: 0.7rem;
+    font-weight: 550;
+    font-family: sans-serif;
+    color: rgba(0, 0, 0, 0.6);
+    margin-bottom: 6px;
 }
